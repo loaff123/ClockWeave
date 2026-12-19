@@ -1,5 +1,9 @@
 # ClockWeave
 
+**Interactive demo** · [Adjust three clocks on a distributed trace](https://loaff123.github.io/ClockWeave/)
+
+**交互演示** · [调整分布式调用中的三个时钟](https://loaff123.github.io/ClockWeave/#zh)
+
 Exact trace-clock consistency under explicit assumptions.
 
 ClockWeave asks whether selected raw trace observations can coexist under one constant additive timestamp correction per declared clock domain and epoch. It reads OTLP JSON/JSONL or legacy Jaeger JSON and returns coupled admissible ranges with attaining assignments, or a source-linked negative cycle. Original timestamps stay unchanged.
